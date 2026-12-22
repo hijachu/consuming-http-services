@@ -47,5 +47,10 @@
     "ts-node": "~7.0.0",
     "tslint": "~5.11.0",
     "typescript": "~2.9.2"
+  },
+  "overrides": {
+    "engine.io": "^6.6.13",
+    "fsevents@^1": "1.2.13",
+    "tar": "^8.0.2"
   }
 }
